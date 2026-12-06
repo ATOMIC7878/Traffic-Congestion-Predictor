@@ -29,4 +29,16 @@ python -m streamlit run app.py
 
 Live routing and weather require working service credentials. Check the configuration in the extracted app and use your own credentials locally. The displayed travel times are model estimates for the Mumbai prototype.
 
+## Project team
+
+This project was built by a team of five.
+
+| Contributor | Profile |
+| --- | --- |
+| Aayush Borkar | Team member |
+| Aditya Mestry | Team member |
+| Jay Sharma | Team member |
+| Zameer Shaikh | Team member, [GitHub](https://github.com/Zameer17), [LinkedIn](https://www.linkedin.com/in/zameer-shaikh-1a9482345) |
+| Rohit Vishwakarma | Team member, [GitHub](https://github.com/ATOMIC7878), [LinkedIn](https://www.linkedin.com/in/rohit-vishwakarma-207476345/) |
+
 [Related project documentation](https://github.com/Zameer17/traffic-app)
